@@ -109,7 +109,6 @@ class MainActivity : AppCompatActivity(), RecognitionListener {
         speechService?.shutdown()
     }
 
-    // Replace your old updateStatus function with this one
     private fun updateStatus(status: String) {
         runOnUiThread {
             binding.statusText.text = status // <-- This is the important change
@@ -124,7 +123,6 @@ class MainActivity : AppCompatActivity(), RecognitionListener {
         }
     }
 
-    // Replace your old onPartialResult function with this one
     override fun onPartialResult(hypothesis: String) {
         val jsonObject = JSONObject(hypothesis)
         val partialText = jsonObject.getString("partial")
