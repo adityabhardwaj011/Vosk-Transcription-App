@@ -1,0 +1,5 @@
+<resources>
+    <string name="start_listening">Start Listening</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="app_name">Vosk Transcription App</string>
+</resources>
